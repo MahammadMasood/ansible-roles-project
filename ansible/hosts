@@ -1,0 +1,2 @@
+localhost ansible_connection=local
+ubuntu@16.171.18.94
